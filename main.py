@@ -18,7 +18,8 @@ REVIEW = (
     "then asks why we're not rich yet — 10/10 chaos, would serve again."
 )
 
-OUTPUT_PATH = "/output/entry.txt"
+OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 MAX_CHARS = 200
 
 
